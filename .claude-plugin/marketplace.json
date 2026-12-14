@@ -1,0 +1,5 @@
+{
+  "name": "mods-daniel",
+  "owner": { "name": "Daniel" },
+  "plugins": [{ "name": "qui-parle-quoi", "source": "./mods/qui-parle-quoi" }]
+}
